@@ -1,0 +1,529 @@
+# Translation of Themes - Online Training in Russian
+# This file is distributed under the same license as the Themes - Online Training package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-06 14:24:40+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: ru\n"
+"Project-Id-Version: Themes - Online Training\n"
+
+#. Theme Name of the theme
+#: style.css inc/register_block_patterns.php:28
+#, gp-priority: high
+msgid "Online Training"
+msgstr "Online Training"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Online Training is a modern WordPress block theme designed for fitness coaches, personal trainers, gyms, and online course creators. It ships with purpose-built block patterns for course listings, curriculum breakdowns, coach and instructor profiles, student reviews, pricing, training blogs, and more — making it easy to launch a professional coaching and course platform without writing code. Fully compatible with Masteriyo LMS for course management, lessons, quizzes, student profiles, and enrollment."
+msgstr "Online Training — это современная блочная тема для WordPress, разработанная для фитнес-тренеров, персональных тренеров, спортивных клубов и авторов онлайн-курсов. Она включает в себя специально разработанные шаблоны блоков для списков курсов, структуры учебных программ, профилей тренеров и инструкторов, отзывов студентов, цен, блогов о тренировках и многого другого — что позволяет легко запустить профессиональную платформу для коучинга и проведения курсов без написания кода. Тема полностью совместима с системой управления обучением Masteriyo LMS для управления курсами, уроками, тестами, профилями студентов и регистрацией."
+
+#: styles/typography/typography-preset-4.json
+msgctxt "Font family name"
+msgid "IBM Plex Sans"
+msgstr "IBM Plex Sans"
+
+#: styles/typography/typography-preset-4.json
+msgctxt "Font family name"
+msgid "IBM Plex Serif"
+msgstr "IBM Plex Serif"
+
+#: styles/typography/typography-preset-4.json
+msgctxt "Style variation name"
+msgid "IBM Plex Serif & IBM Plex Sans"
+msgstr "IBM Plex Serif и IBM Plex Sans"
+
+#: styles/typography/typography-preset-3.json
+msgctxt "Font family name"
+msgid "Plus Jakarta Sans"
+msgstr "Plus Jakarta Sans"
+
+#: styles/typography/typography-preset-3.json
+msgctxt "Font family name"
+msgid "Instrument Serif "
+msgstr "Instrument Serif "
+
+#: styles/typography/typography-preset-3.json
+msgctxt "Style variation name"
+msgid "Instrument Serif & Plus Jakarta Sans"
+msgstr "Instrument Serif и Plus Jakarta Sans"
+
+#: styles/typography/typography-preset-2.json
+msgctxt "Font family name"
+msgid "Roboto"
+msgstr "Roboto"
+
+#: styles/typography/typography-preset-2.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: styles/typography/typography-preset-2.json
+msgctxt "Style variation name"
+msgid "Roboto & Montserrat"
+msgstr "Roboto и Montserrat"
+
+#: styles/typography/typography-preset-1.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr "Poppins"
+
+#: styles/typography/typography-preset-1.json
+msgctxt "Font family name"
+msgid "Open Sans"
+msgstr "Open Sans"
+
+#: styles/typography/typography-preset-1.json
+msgctxt "Style variation name"
+msgid "Open Sans & Poppins"
+msgstr "Open Sans и Poppins"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header Style 2"
+msgstr "Стиль заголовка 2"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Заголовок"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading H6"
+msgstr "Заголовок H6"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading H5"
+msgstr "Заголовок H5"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading H4"
+msgstr "Заголовок H4"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading H3"
+msgstr "Заголовок H3"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading H2"
+msgstr "Заголовок H2"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading H1"
+msgstr "Заголовок H1"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr "Показывать"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XL"
+msgstr "XL"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Большой"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Средний"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Маленький"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Small"
+msgstr "X Маленький"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Sora"
+msgstr "Sora"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XX-Large"
+msgstr "XX-Большой"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Large"
+msgstr "X-Большой"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Большой"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Regular"
+msgstr "Обычный"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Маленький"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Small"
+msgstr "X-Маленький"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Tiny"
+msgstr "Крошечный"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Stroke"
+msgstr "Контур"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Background Dark"
+msgstr "Тёмный фон"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Background Light"
+msgstr "Светлый фон"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "White"
+msgstr "Белый"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Muted Text"
+msgstr "Приглушённый текст"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Text Soft"
+msgstr "Мягкий текст"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Text Light"
+msgstr "Текст светлый"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Text Dark"
+msgstr "Текст тёмный"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr "Дополнительный"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Primary Soft"
+msgstr "Основной мягкий"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Primary Light"
+msgstr "Основной светлый"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr "Основной"
+
+#: inc/patterns/templates/home.php:15
+msgid "Home"
+msgstr "Главная"
+
+#: inc/patterns/templates/archive.php:15
+msgid "Archive"
+msgstr "Архив"
+
+#: inc/patterns/templates/404.php:17
+msgid "404"
+msgstr "404"
+
+#: inc/patterns/layout/testimonials.php:18
+msgid "Testimonials"
+msgstr "Отзывы"
+
+#: inc/patterns/layout/team.php:20
+msgid "Team"
+msgstr "Команда"
+
+#: inc/patterns/layout/stats.php:15
+msgid "Stats"
+msgstr "Статистика"
+
+#: inc/patterns/layout/pricing.php:15
+msgid "Membership Pricing"
+msgstr "Цена на членство"
+
+#: inc/patterns/layout/philosophy.php:17
+msgid "Philosophy"
+msgstr "Философия"
+
+#: inc/patterns/layout/masterclasses.php:20
+msgid "Video Masterclasses"
+msgstr "Видео-мастерклассы"
+
+#: inc/patterns/layout/how-it-works.php:17
+msgid "How It Works"
+msgstr "Как это работает"
+
+#: inc/patterns/layout/hero.php:18
+msgid "Hero"
+msgstr "Hero"
+
+#: inc/patterns/layout/header.php:15
+msgid "Header"
+msgstr "Заголовок"
+
+#: inc/patterns/layout/footer.php:15
+msgid "Footer"
+msgstr "Подвал"
+
+#: inc/patterns/layout/faq.php:15
+msgid "FAQs"
+msgstr "Часто задаваемые вопросы"
+
+#: inc/patterns/layout/cta.php:17
+msgid "CTA"
+msgstr "Призыв к действию"
+
+#: inc/patterns/layout/courses.php:22
+msgid "Courses"
+msgstr "Курсы"
+
+#: inc/patterns/layout/course-reviews.php:15
+msgid "Course - Student Reviews"
+msgstr "Курс - Отзывы студентов"
+
+#: inc/patterns/layout/course-pricing-card.php:15
+msgid "Course - Pricing Card"
+msgstr "Курс -  карточка тарифа"
+
+#: inc/patterns/layout/course-overview.php:19
+msgid "Course - Overview"
+msgstr "Курс - Обзор"
+
+#: inc/patterns/layout/course-instructor.php:17
+msgid "Course - Instructor"
+msgstr "Курс - Инструктор курса"
+
+#: inc/patterns/layout/course-hero.php:17
+msgid "Course - Hero"
+msgstr "Курс - Тема дня"
+
+#: inc/patterns/layout/course-curriculum.php:17
+msgid "Course - Curriculum"
+msgstr "Курс - План курса"
+
+#: inc/patterns/layout/contact.php:19
+msgid "Contact"
+msgstr "Обратная связь"
+
+#: inc/patterns/layout/coach.php:17
+msgid "Meet the Coach"
+msgstr "Познакомьтесь с тренером"
+
+#: inc/patterns/layout/client-results.php:20
+msgid "Client Results"
+msgstr "Результаты клиента"
+
+#: inc/patterns/layout/categories.php:22
+msgid "Course Categories"
+msgstr "Рубрики курса"
+
+#: inc/patterns/layout/blog-featured.php:17
+msgid "Blog - Featured Post"
+msgstr "Блог - Избранная запись"
+
+#: inc/patterns/layout/articles.php:20
+msgid "Articles"
+msgstr "Статьи"
+
+#: inc/admin.php:137
+msgid "Learn More"
+msgstr "Подробнее"
+
+#: inc/admin.php:132
+msgid "Install & Activate Masteriyo LMS"
+msgstr "Установить и активировать Masteriyo LMS"
+
+#: inc/admin.php:131
+msgid "Activate Masteriyo LMS"
+msgstr "Активировать Masteriyo LMS"
+
+#: inc/admin.php:123
+msgid "Complete course builder"
+msgstr "Полный конструктор курсов"
+
+#: inc/admin.php:122
+msgid "Multiple payment options"
+msgstr "Несколько вариантов оплаты"
+
+#: inc/admin.php:121
+msgid "Install and create your first course in minutes"
+msgstr "Установить и создайте свой первый курс за несколько минут"
+
+#: inc/admin.php:121
+msgid "Quick setup"
+msgstr "Быстрая настройка"
+
+#. translators: %s: Masteriyo LMS
+#: inc/admin.php:117
+msgid "Create and Sell Online Courses with %s!"
+msgstr "Создавайте и продавайте онлайн-курсы с помощью %s!"
+
+#: inc/admin.php:112
+msgid "This theme works best with Masteriyo LMS"
+msgstr "Эта тема лучше всего работает с системой управления обучением Masteriyo LMS"
+
+#: inc/admin.php:105
+msgid "Dismiss this notice."
+msgstr "Отклонить это уведомление."
+
+#: inc/admin.php:100
+msgid "Done"
+msgstr "Готово"
+
+#: inc/admin.php:99
+msgid "Installing"
+msgstr "Установка"
+
+#: inc/admin.php:98
+msgid "Activating"
+msgstr "В процессе активации"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Подвал"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page No Title"
+msgstr "Страница без названия"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Vertical Header"
+msgstr "Вертикальный заголовок"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header With Large Title"
+msgstr "Заголовок с большим названием заголовка"
+
+#: styles/colors/01-Bronze.json
+msgctxt "Style variation name"
+msgid "Bronze"
+msgstr "Бронза"
+
+#: styles/colors/02-Moss.json
+msgctxt "Style variation name"
+msgid "Moss"
+msgstr "Мосс"
+
+#: styles/colors/03-Crimson.json
+msgctxt "Style variation name"
+msgid "Crimson"
+msgstr "Малиновый"
+
+#: theme.json styles/colors/01-Bronze.json styles/colors/02-Moss.json
+#: styles/colors/03-Crimson.json
+msgctxt "Color name"
+msgid "Ink Muted"
+msgstr "Приглушенный чернильный"
+
+#: inc/patterns/layout/categories-disciplines.php:24
+msgid "Categories - Pick Your Discipline"
+msgstr "Рубрики - Выберите свою дисциплину"
+
+#: inc/patterns/layout/blog-articles.php:26
+msgid "Blog - Filter & Article Grid"
+msgstr "Блог - Фильтр и сетка статей"
+
+#: inc/patterns/layout/about-training-approach.php:20
+msgid "About - Training Approach"
+msgstr "О нас - Наш подход к тренировкам"
+
+#: inc/patterns/layout/about-timeline.php:15
+msgid "About - Timeline"
+msgstr "О нас - Часовая ось"
+
+#: inc/patterns/layout/about-story.php:17
+msgid "About - Story"
+msgstr "О нас - Наша история"
+
+#: inc/patterns/layout/about-hero.php:15
+msgid "About - Hero"
+msgstr "О нас - Герой"
+
+#: inc/admin.php:145
+msgid "Masteriyo LMS preview"
+msgstr "Предварительный просмотр Masteriyo LMS"
+
+#: inc/admin.php:123
+msgid "Drag & drop builder with quizzes, certificates & assignments"
+msgstr "Построитель перетаскивания с тестами, сертификатами и заданиями"
+
+#: inc/admin.php:122
+msgid "Built-in payment system with Stripe, PayPal & more"
+msgstr "Встроенная система платежей с Stripe, PayPal и др"
+
+#: inc/admin.php:120
+msgid "The complete WordPress LMS solution for educators and businesses. Build engaging courses, track student progress, and monetize your knowledge with zero coding required."
+msgstr "Комплексное решение WordPress LMS для преподавателей и безнеса. Создавайте захватывающие курсы, отслеживайте успех студентов и монетизируйте свои знания без необходимости программирования."
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://themegrill.com/"
+msgstr "https://themegrill.com/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "ThemeGrill"
+msgstr "ThemeGrill"
